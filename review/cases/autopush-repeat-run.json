@@ -1,0 +1,8 @@
+{
+  "topic": "Autopush",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Simulate a first-file failure with no network",
+  "expect": "Later files remain unprocessed",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
