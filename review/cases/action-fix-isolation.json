@@ -1,0 +1,8 @@
+{
+  "topic": "Action fix",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Decline a proposed correction to a mock run",
+  "expect": "No file is changed and no retry occurs",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
