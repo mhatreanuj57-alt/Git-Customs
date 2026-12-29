@@ -1,0 +1,8 @@
+{
+  "topic": "Workflow",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Inspect a mocked completed workflow",
+  "expect": "Its reported status matches the fixture",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
