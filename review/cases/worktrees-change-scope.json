@@ -1,0 +1,8 @@
+{
+  "topic": "Worktrees",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "List a fixture with a second linked worktree",
+  "expect": "Both checkout locations are reported",
+  "variant": "Change scope",
+  "verify": "Snapshot the fixture before and after. Confirm only the intended files or records changed."
+}
