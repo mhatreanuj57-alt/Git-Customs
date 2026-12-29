@@ -1,0 +1,8 @@
+{
+  "topic": "Doctor",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Run diagnostics on a clean fixture",
+  "expect": "The report identifies repository state without edits",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
