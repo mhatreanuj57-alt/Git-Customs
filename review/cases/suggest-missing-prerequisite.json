@@ -1,0 +1,8 @@
+{
+  "topic": "Suggest",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Preview changes to two tracked files",
+  "expect": "The preview leaves the index and working tree alone",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
