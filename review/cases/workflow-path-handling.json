@@ -1,0 +1,8 @@
+{
+  "topic": "Workflow",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Inspect a mocked completed workflow",
+  "expect": "Its reported status matches the fixture",
+  "variant": "Path handling",
+  "verify": "Repeat from a directory named QA Samples 02. Confirm paths remain intact and results match the baseline."
+}
