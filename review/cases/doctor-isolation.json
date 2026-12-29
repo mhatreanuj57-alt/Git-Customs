@@ -1,0 +1,8 @@
+{
+  "topic": "Doctor",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Run diagnostics on a clean fixture",
+  "expect": "The report identifies repository state without edits",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
