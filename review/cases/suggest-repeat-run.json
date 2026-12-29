@@ -1,0 +1,8 @@
+{
+  "topic": "Suggest",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Preview changes to two tracked files",
+  "expect": "The preview leaves the index and working tree alone",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
