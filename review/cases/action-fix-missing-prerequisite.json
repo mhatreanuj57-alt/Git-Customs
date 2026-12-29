@@ -1,0 +1,8 @@
+{
+  "topic": "Action fix",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Decline a proposed correction to a mock run",
+  "expect": "No file is changed and no retry occurs",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
