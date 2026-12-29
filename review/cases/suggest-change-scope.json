@@ -1,0 +1,8 @@
+{
+  "topic": "Suggest",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Preview changes to two tracked files",
+  "expect": "The preview leaves the index and working tree alone",
+  "variant": "Change scope",
+  "verify": "Snapshot the fixture before and after. Confirm only the intended files or records changed."
+}
