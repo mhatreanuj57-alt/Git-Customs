@@ -1,0 +1,8 @@
+{
+  "topic": "Suggest",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Preview changes to two tracked files",
+  "expect": "The preview leaves the index and working tree alone",
+  "variant": "Path handling",
+  "verify": "Repeat from a directory named QA Samples 02. Confirm paths remain intact and results match the baseline."
+}
