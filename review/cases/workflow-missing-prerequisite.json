@@ -1,0 +1,8 @@
+{
+  "topic": "Workflow",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Inspect a mocked completed workflow",
+  "expect": "Its reported status matches the fixture",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
