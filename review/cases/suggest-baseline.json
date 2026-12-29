@@ -1,0 +1,8 @@
+{
+  "topic": "Suggest",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Preview changes to two tracked files",
+  "expect": "The preview leaves the index and working tree alone",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
