@@ -1,0 +1,8 @@
+{
+  "topic": "Autopush",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Simulate a first-file failure with no network",
+  "expect": "Later files remain unprocessed",
+  "variant": "Isolation",
+  "verify": "Run separately in two local fixtures with distinct names. Confirm each output references only its own fixture."
+}
