@@ -1,0 +1,8 @@
+{
+  "topic": "Autopush",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Simulate a first-file failure with no network",
+  "expect": "Later files remain unprocessed",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
