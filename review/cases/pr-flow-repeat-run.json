@@ -1,0 +1,8 @@
+{
+  "topic": "PR flow",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Read mock pull request details",
+  "expect": "The base and head match the supplied example",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
