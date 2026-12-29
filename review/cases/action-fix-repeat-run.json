@@ -1,0 +1,8 @@
+{
+  "topic": "Action fix",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Decline a proposed correction to a mock run",
+  "expect": "No file is changed and no retry occurs",
+  "variant": "Repeat run",
+  "verify": "Repeat without cleaning the workspace. Inspect the resulting state for duplicated operations or stale artifacts."
+}
