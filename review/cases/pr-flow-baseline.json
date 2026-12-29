@@ -1,0 +1,8 @@
+{
+  "topic": "PR flow",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Read mock pull request details",
+  "expect": "The base and head match the supplied example",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
