@@ -1,0 +1,8 @@
+{
+  "topic": "Worktrees",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "List a fixture with a second linked worktree",
+  "expect": "Both checkout locations are reported",
+  "variant": "Baseline",
+  "verify": "Run in a disposable workspace and compare the observed output with the expected result. Record the exact inputs."
+}
