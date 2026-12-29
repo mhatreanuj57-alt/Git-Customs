@@ -1,0 +1,8 @@
+{
+  "topic": "PR flow",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Read mock pull request details",
+  "expect": "The base and head match the supplied example",
+  "variant": "Missing prerequisite",
+  "verify": "Omit one required input in a copy. Check for an actionable diagnostic and no misleading success report."
+}
