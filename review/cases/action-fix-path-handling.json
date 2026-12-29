@@ -1,0 +1,8 @@
+{
+  "topic": "Action fix",
+  "setup": "Disposable Windows Git fixture using a local mock CLI and disconnected remotes",
+  "exercise": "Decline a proposed correction to a mock run",
+  "expect": "No file is changed and no retry occurs",
+  "variant": "Path handling",
+  "verify": "Repeat from a directory named QA Samples 02. Confirm paths remain intact and results match the baseline."
+}
