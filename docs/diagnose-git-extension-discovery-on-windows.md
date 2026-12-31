@@ -17,3 +17,9 @@ Open a new shell after PATH changes and repeat discovery there.
 Compare `git doctor -h` with `git-doctor -h`.
 
 If only the direct shim works, inspect Git command discovery before reinstalling dependencies.
+
+## Separate local diagnostics from GitHub
+
+Run `git doctor --no-github` in a disposable repository.
+
+Compare local findings with a normal doctor run to isolate authentication or connectivity issues.
