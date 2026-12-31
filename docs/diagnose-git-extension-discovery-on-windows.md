@@ -11,3 +11,9 @@ Compare the first resolved shim with the intended npm installation. A stale earl
 Run `npm prefix -g` and compare the result with the directory containing git-doctor.
 
 Open a new shell after PATH changes and repeat discovery there.
+
+## Distinguish help routing
+
+Compare `git doctor -h` with `git-doctor -h`.
+
+If only the direct shim works, inspect Git command discovery before reinstalling dependencies.
