@@ -23,3 +23,9 @@ If only the direct shim works, inspect Git command discovery before reinstalling
 Run `git doctor --no-github` in a disposable repository.
 
 Compare local findings with a normal doctor run to isolate authentication or connectivity issues.
+
+## Check shell compatibility
+
+Record `$PSVersionTable.PSVersion` in the shell where a command failed.
+
+Reproduce with the same PowerShell edition and Git version before comparing quoting behavior.
