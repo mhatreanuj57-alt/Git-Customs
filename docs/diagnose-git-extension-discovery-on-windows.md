@@ -5,3 +5,9 @@
 In PowerShell run `Get-Command git-doctor -All`.
 
 Compare the first resolved shim with the intended npm installation. A stale earlier PATH entry can shadow updates.
+
+## Locate the npm prefix
+
+Run `npm prefix -g` and compare the result with the directory containing git-doctor.
+
+Open a new shell after PATH changes and repeat discovery there.
